@@ -8,7 +8,7 @@
 * Data Directory on Dark: /dark/hal/data/20261211_Lick/
 * Starlist: /mnt/shaenobs/observers/dmehta/starlist_20261211.txt
 * Setup saved to: /dmehta/20261211_setup.kast
-* Observers: Reid, Elinor, Alison (calibrations, observing), Darshana (planning, calibrations, observing, logging)
+* Observers: Reid, Elinor, Alison (calibrations, observing), Darshana & Nico (planning, calibrations, observing, logging)
 
 ## Setup: 
 
