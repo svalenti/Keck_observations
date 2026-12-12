@@ -1,13 +1,13 @@
 # Observation Log 20261211
 
-* Conditions: 
-* Seeing: 
+* Conditions: Very Windy
+* Seeing: 3.8
 * SA: Elinor Gates
 * OA: Paul Canton
 * Data Directory: https://mthamilton.ucolick.org/data/
 * Data Directory on Dark: /dark/hal/data/20261211_Lick/
-* Starlist: /mnt/shaenobs/observers/nretamal/starlist_20261211.txt
-* Setup saved to: /nretamal/20261211_setup.kast
+* Starlist: /mnt/shaenobs/observers/dmehta/starlist_20261211.txt
+* Setup saved to: /dmehta/20261211_setup.kast
 * Observers: Reid, Elinor, Alison (calibrations, observing), Darshana (planning, calibrations, observing, logging)
 
 ## Setup: 
@@ -32,18 +32,17 @@
 |r103-105|3|arcs_2p0|2| || HgCdArNe 2"|
 |b106-116|11|flats           |15| ||Superblue at 80|
 |r106-116|11|flats           |2.5 | |||
-|b117-128|11|bias           |0| |||
-|r117-128|11|bias           |0| |||
-
-|b1029|1| BD284211          |140| |||
-|r1031|1| BD284211          |140| |||
-|b1030|1| BD284211          |100| |||
-|r1032|1| BD284211          |100| |||
-|b1031-1039||SN2026obc           |1200| |||
-|r1033-1041||SN2026obc           |1200| |||
-|b1040|1| HD19445          |60| ||| 
-|r1042|1| HD19445         |40| |||
-|b1041|1| HD19445          |40| ||| 
-|r1043|1| HD19445         |40| |||
+|b117-127|11|bias           |0| |||
+|r117-127|11|bias           |0| |||
+|b128|1| HD19445         |40| ||2" throughout|
+|r128|1| HD19445         |40| |||
+|b129|1| 2026alof          |900| |||
+|r129|1| 2026alof          |900| |||
+|b130-32|3| 2026alof          |1200| |||
+|r130-32|3| 2026alof          |1200| |||
+|b133-35|3| 2026sqf          |600| |||
+|r133-35|3| 2026sqf          |600| |||
+|b136|1| Feige34        |180| |||
+|r136|1| Feige34         |180| |||
 
 
